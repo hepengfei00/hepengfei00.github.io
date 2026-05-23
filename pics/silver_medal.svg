@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Silver medal">
+  <defs>
+    <linearGradient id="silver" x1="16" y1="18" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset=".45" stop-color="#d8dee7"/>
+      <stop offset="1" stop-color="#a9b4c2"/>
+    </linearGradient>
+  </defs>
+  <path fill="#26364f" d="M18 4h11l6 18H24L18 4z"/>
+  <path fill="#3f6fb5" d="M35 4h11l-6 18H29L35 4z"/>
+  <circle cx="32" cy="40" r="19" fill="#9aa6b2"/>
+  <circle cx="32" cy="40" r="16" fill="url(#silver)"/>
+  <circle cx="32" cy="40" r="11" fill="none" stroke="#ffffff" stroke-width="2" opacity=".7"/>
+</svg>
